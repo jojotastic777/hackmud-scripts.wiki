@@ -8,10 +8,10 @@ This is the core module to the whole idea of a blockchain in hackmud.
    */
 </pre><pre>
 /**
-   * GenesisBlock: Special block placed at the beginning of a blockChain. not strictly required, but heavily recommended.
-   * @param  {array}  blockChain See documentation at the top of this file.
-   * @constructor
-   */
+  * GenesisBlock: Special block placed at the beginning of a blockChain. not strictly required, but heavily recommended.
+  * @param  {array}  blockChain See documentation at the top of this file.
+  * @constructor
+  */
 </pre>
 
 DemoBlock is special, in that it only exists for demonstation purposes. If you want to know how it works, I suggest looking at the comments surrounding it.
